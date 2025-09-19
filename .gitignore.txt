@@ -6,22 +6,14 @@
 [Ll]ogs/
 [Mm]emoryCaptures/
 UserSettings/
-[Ll]ightmap*
-[Ff]ilmic/*
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
+[Ll]ibrary/PackageCache/
 
-# Visual Studio / Rider
+# IDE / Proyectos
 *.csproj
 *.sln
 *.user
 *.userprefs
-*.DotSettings*
-
-# Package cache (se regenera)
-[Ll]ibrary/PackageCache/
+*.VC.db
+*.pidb
+*.mdb
+*.opendb
